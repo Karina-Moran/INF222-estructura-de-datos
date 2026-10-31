@@ -9,15 +9,14 @@ para entender mejor el tema.
 class Nodo:
     """Representa un elemento individual dentro de la lista enlazada."""
     def __init__(self, valor):
-        self.valor = valor    # El dato que guardamos (ej. cédula, código, etc.)
-        self.siguiente = None # El enlace al próximo nodo en memoria
+        self.valor = valor    
+        self.siguiente = None
 
 
 class ListaEnlazada:
     """Implementación propia de una lista enlazada simple para el laboratorio."""
-    # Aqui le estoy documentando cada paso 
     def __init__(self):
-        self.cabeza = None    # Apunta al primer elemento de nuestra lista
+        self.cabeza = None 
 
     def esta_vacia(self):
         """Retorna True si todavía no hay ningún nodo registrado."""
@@ -49,7 +48,7 @@ class ListaEnlazada:
 
 
 if __name__ == "__main__":
-    print(" PRUEBAS DEL LABORATORIO 05: LISTA ENLAZADA SIMPLE")
+    print("PRUEBAS DEL LABORATORIO 05: LISTA ENLAZADA SIMPLE")
     
     registro_estudiantes = ListaEnlazada()
     
